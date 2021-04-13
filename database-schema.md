@@ -11,8 +11,9 @@
 
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
+|id | integer | Primary Key, not null |
 | title | string(255) | not null|
-| BearId | string(255) | not null |
+| BearId | string(255) | not null, Foreign Key |
 | price | integer | 
 |description | string(255) |
 
