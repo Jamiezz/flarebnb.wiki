@@ -7,7 +7,7 @@
 | username | string(255) |
 | hashed password | string |
 
-#bookings
+# bookings
 
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
