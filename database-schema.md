@@ -37,14 +37,14 @@
 |user_id | int |
 | rating | int |
 
-#den reviews joins
+# den reviews joins
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
 | id | int | pk |
 | den_id | int |
 | review_id | int |
 
-#dens
+# dens
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
 | id | int | pk |
@@ -54,7 +54,7 @@
 | price | int |
 | host_id | int |
 
-#dens comforts joins
+# dens comforts joins
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
 | id | int | pk |
