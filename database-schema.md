@@ -7,6 +7,17 @@
 | username | string(255) |
 | hashed password | string |
 
+#bookings
+
+| column | datatype | restrictions |
+| ----------- | ----------- | ----------- |
+| title | string(255) | not null|
+| BearId | string(255) | not null |
+| price | integer | 
+|description | string(255) |
+
+
+
 # Dens
 | column | datatype | restrictions |
 | ----------- | ----------- | ----------- |
