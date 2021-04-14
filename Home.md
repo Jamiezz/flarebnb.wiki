@@ -1,1 +1,3 @@
-Welcome to the bearbnb2 wiki!
+Welcome to the flarebnb wiki
+
+this project allows you to rent different colored flares
